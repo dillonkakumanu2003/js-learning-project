@@ -1,0 +1,44 @@
+button {
+    width: 100px;
+    margin-right: 10px;
+    padding: 15px;
+    border-radius: 20px;
+    border: 0px solid black;
+    font-size: large;
+    cursor: pointer;
+}
+
+#red {
+    background-color: red;
+    transition: 0.1s;
+}
+#red:hover{
+    background-color: white;
+    border: 0.1px solid red;
+    color: red;
+}
+
+#green{
+    background-color: greenyellow;
+    transition: 0.1s;
+}
+#green:hover{
+    background-color: white;
+    border: 0.1px solid greenyellow;
+    color: greenyellow;
+}
+
+#blue{
+    background-color: aliceblue;
+    transition: 0.1s;
+}
+#blue:hover{
+    background-color: white;
+    border: 0.1px solid aliceblue;
+    color: aliceblue;
+}
+
+#reset {
+    display: block;
+    margin-top: 10px;
+}

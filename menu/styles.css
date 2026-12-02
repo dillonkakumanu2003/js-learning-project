@@ -1,0 +1,10 @@
+a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: aliceblue;
+    color: black;
+    text-decoration: none;
+    border: 0.1 solid gray;
+    border-radius: 36px;
+}
